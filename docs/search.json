@@ -257,5 +257,54 @@
     "title": "Areas of Interest and Explorations",
     "section": "How did Tweets Regarding Impeachment and the Mueller Report use Sentiment and Themes to Frame Political Narratives in 2019?",
     "text": "How did Tweets Regarding Impeachment and the Mueller Report use Sentiment and Themes to Frame Political Narratives in 2019?"
+  },
+  {
+    "objectID": "research_poster.html#question",
+    "href": "research_poster.html#question",
+    "title": "Framing the 2024 Tickets:How Do CNN and Fox News Differentially Frame Male and Female 2024 Candidates Across Words and Visuals?",
+    "section": "Question",
+    "text": "Question\nHow do partisan news networks CNN and Fox News employ different framing tactics when discussing male and female 2024 presidential and vice-presidential nominees Kamala Harris, Donald Trump, Tim Walz and JD Vance, across both written article text and lead photographs?\n\nData\nText Corpus: Scraped online news articles from CNN and Fox News covering the 2024 campaign tickets across 8 candidate-network datasets. Visual Corpus: Extracted direclty from the scraped CNN and Fox News articles across all four candidates. Removed generic netwoek logos, banners, and headlining images.\n\n\nMethods\nText Framing (5-Word Context) Full candidate names were glued together prior to tokeninzation. Tokens within 5 words of a canidate mention were matched against a custom 6-category framing directory (Leadership & Strength, Strategy & Competence, Economy & Working Class, Motherhood & Womanhood, Fatherhod & Masculinity, and Religion, Emotion & Character) and then subsequently summarized by candidate and network.\nVisual Framing: Images were scaled to measure features such as detected face counts, largest face area, rule-of-thirds and mean grayscale brightness."
+  },
+  {
+    "objectID": "research_poster.html#text-framing-findings",
+    "href": "research_poster.html#text-framing-findings",
+    "title": "Framing the 2024 Tickets:How Do CNN and Fox News Differentially Frame Male and Female 2024 Candidates Across Words and Visuals?",
+    "section": "Text Framing Findings",
+    "text": "Text Framing Findings\n Mean document net dictionary sentiment score per 100 woords across CNN and Fox News 2024 campaign articles cover Harris, Trump, Walz and Vance.\n\nPercentage share of candidate framing words across six themes, comparing pooled female (Harris) vs. male (Trump, Walz, Vance) nominees on CNN and Fox News.\n\nRate of candidate-adjacent framing words across six themes for each individual nominee on CNN and Fox News."
+  },
+  {
+    "objectID": "research_poster.html#topic-finding",
+    "href": "research_poster.html#topic-finding",
+    "title": "Framing the 2024 Tickets:How Do CNN and Fox News Differentially Frame Male and Female 2024 Candidates Across Words and Visuals?",
+    "section": "Topic finding",
+    "text": "Topic finding\n[State one finding using the topic labels you developed from words and texts.]\n\n[Caption: identify the modeled corpus, k, and what the bars measure.]"
+  },
+  {
+    "objectID": "research_poster.html#check-the-original-texts",
+    "href": "research_poster.html#check-the-original-texts",
+    "title": "Framing the 2024 Tickets:How Do CNN and Fox News Differentially Frame Male and Female 2024 Candidates Across Words and Visuals?",
+    "section": "Check the original texts",
+    "text": "Check the original texts\nSentiment: [Quote a short passage with its document ID or source link. Explain whether its score captures the wording.]\nTopics: [Give keywords and a short passage that support one label. Include an ambiguous example.]\n\nLimits\nSentiment: [Describe a concrete mismatch or context the dictionary misses.]\nTopics: [Describe a mixed theme, sensitivity to a choice, or limitation of your labels.]\n\n\nAnswer to the question\n[Connect the two findings. State what this corpus can and cannot establish.]"
+  },
+  {
+    "objectID": "research_poster.html#visual-framing-findings",
+    "href": "research_poster.html#visual-framing-findings",
+    "title": "Framing the 2024 Tickets:How Do CNN and Fox News Differentially Frame Male and Female 2024 Candidates Across Words and Visuals?",
+    "section": "Visual Framing Findings",
+    "text": "Visual Framing Findings\n\nMean grayscale brightness (0–1 scale) across CNN and Fox News lead photographs by nominee.\n\nLargest detected face area across verified CNN and Fox News lead photographs"
+  },
+  {
+    "objectID": "research_poster.html#visual-framing-findings-cont.",
+    "href": "research_poster.html#visual-framing-findings-cont.",
+    "title": "Framing the 2024 Tickets:How Do CNN and Fox News Differentially Frame Male and Female 2024 Candidates Across Words and Visuals?",
+    "section": "Visual Framing Findings cont.",
+    "text": "Visual Framing Findings cont.\n\nFace detection boxes comparing extreme close-ups CNN and Fox News\n\nLimits\nDictionary & Window: Selecting keywords across six categories required subjective choices and overlapping phrases, potentially splitting related themes while erasing tone and context in candidate descriptions or interviews.\nPaired Article-Thumbnails: While ensuring direct 1 to 1 consitency between every text article and image, restricting visual corpus to each articles lead photographs or thumbnails potentially prevented more complex image modeling.\n\n\nAnswer to the question\nCNN and Fox News broadcasting and coverage and framing of the 2024 nominees Kamala Harris, Donald Trump, Tim Walz, and JD Vance consist of distinct gendered, hierarchial and familal themes across both text and imagery. Male candidates are linked much more to fatherhood and masculinity while Harris is tied more to economic issues, and each network reinforces these differences through how close-up and brightly lit their thumbnail photos are.\n\n\nWhat this reveals\nCNN and Fox News rely on distinct gendered tropes across both words and visuals—tying male nominees heavily to fatherhood and masculinity while framing Harris primarily around economic policy (especially on CNN). This reflects a political almost double standard: male candidates can leverage traditional fatherhood as a reliable strength, whereas female candidates face heightened pressures to prove executive competency and proficiency through policy."
+  },
+  {
+    "objectID": "research.html#framing-the-2024-tickets-how-do-cnn-and-fox-news-differentially-frame-male-and-female-2024-candidates-across-words-and-visuals",
+    "href": "research.html#framing-the-2024-tickets-how-do-cnn-and-fox-news-differentially-frame-male-and-female-2024-candidates-across-words-and-visuals",
+    "title": "Areas of Interest and Explorations",
+    "section": "Framing the 2024 Tickets: How Do CNN and Fox News Differentially Frame Male and Female 2024 Candidates Across Words and Visuals?",
+    "text": "Framing the 2024 Tickets: How Do CNN and Fox News Differentially Frame Male and Female 2024 Candidates Across Words and Visuals?"
   }
 ]

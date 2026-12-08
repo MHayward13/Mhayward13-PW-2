@@ -1,0 +1,109 @@
+---
+title: "Framing the 2024 Tickets:How Do CNN and Fox News Differentially Frame Male and Female 2024 Candidates Across Words and Visuals?"
+subtitle: "Computational Text & Visual Framing Showcase· December 8, 2026"
+author: "Madison Hayward · POLS 4130 · Fall 2026"
+navbar: false
+page-footer: false
+format:
+  html:
+    page-layout: custom
+    embed-resources: true
+    toc: false
+    theme: flatly
+---
+
+<!-- Run W9-1–8 first, then replace every bracketed prompt below and Render.
+     Keep the existing layout. Both PNGs come from your R script. -->
+
+<style>
+body { margin: 0 auto; padding: 40px 48px; max-width: 1500px; box-sizing: border-box; background: #f7f3ea; color: #17233b; font-family: "Avenir Next", Arial, sans-serif; }
+#quarto-content { max-width: 100%; }
+#title-block-header { border-bottom: 6px solid #c92a3d; margin-bottom: 30px; }
+h1.title { font-size: 48px; font-weight: 700; line-height: 1.1; }
+.subtitle { font-size: 24px; }
+.poster { display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 36px; font-size: 21px; line-height: 1.4; }
+.poster h2 { font-size: 28px; color: #c92a3d; margin-top: 0; }
+.poster h3 { font-size: 23px; color: #17233b; }
+.poster ul { padding-left: 22px; }
+.poster .cell { margin: 12px 0; }
+.small-source { margin-top: 26px; font-size: 17px; border-top: 1px solid #ddd9d0; padding-top: 16px; }
+@media(max-width: 900px) { .poster { display: block; } .poster > div { margin-bottom: 28px; } h1.title { font-size: 36px; } body { padding: 20px; } }
+</style>
+
+::: {.poster}
+::: {.column-one}
+## Question
+
+How do partisan news networks **CNN** and **Fox News** employ different framing tactics when discussing male and female 2024 presidential and vice-presidential nominees **Kamala Harris**, **Donald Trump**, **Tim Walz** and **JD Vance**, across both written article text and lead photographs? 
+
+### Data
+
+**Text Corpus:** Scraped online news articles from **CNN** and **Fox News** covering the 2024 campaign tickets across 8 candidate-network datasets. 
+**Visual Corpus:** Extracted direclty from the scraped CNN and Fox News articles across all four candidates. Removed generic netwoek logos, banners, and headlining images. 
+
+
+### Methods
+
+**Text Framing (5-Word Context)** Full candidate names were glued together prior to tokeninzation. Tokens within 5 words of a canidate mention were matched against a custom **6-category framing directory** (*Leadership & Strength*, *Strategy & Competence*, *Economy & Working Class*, *Motherhood & Womanhood*, *Fatherhod & Masculinity*, and *Religion, Emotion & Character*) and then subsequently summarized by candidate and network. 
+
+**Visual Framing:** Images were scaled to measure features such as **detected face counts**, **largest face area**, **rule-of-thirds** and **mean grayscale brightness**. 
+:::
+
+::: {.column-two}
+## Text Framing Findings
+
+![](<Politican Images/Overall Sentiment Score By Politician and Network.png>){fig-alt="Mean net dictionary sentiment score per 100 words by politician and network."}
+*Mean document net dictionary sentiment score per 100 woords across CNN and Fox News 2024 campaign articles cover Harris, Trump, Walz and Vance.*
+
+
+![](<Politican Images/Male vs. Female Framing.png>){fig-alt="Male vs. female politician framing across six categories on CNN and Fox News."}
+
+*Percentage share of candidate framing words across six themes, comparing pooled female (Harris) vs. male (Trump, Walz, Vance) nominees on CNN and Fox News.*
+
+
+![](<Politican Images/Target Candidate Framing Across 6 Dimensions.png>){fig-alt="Targeted candidate framing across six dimensions within a 5-word window."}
+
+*Rate of candidate-adjacent framing words across six themes for each individual nominee on CNN and Fox News.*
+
+## Visual Framing Findings
+
+![](<Politican Images/Visual Brightness.png>){fig-alt="Boxplot of mean grayscale brightness (0 to 1 scale) across candidates and networks."}
+
+*Mean grayscale brightness (0–1 scale) across CNN and Fox News lead photographs by nominee.*
+
+![](<Politican Images/Visual Prominance- FAce size CNN and Fox.png>){fig-alt="Boxplot of largest detected face area percentage across candidates and networks."}
+
+*Largest detected face area across verified CNN and Fox News lead photographs*
+:::
+
+::: {.column-three}
+
+## Visual Framing Findings cont. 
+
+![](<Politican Images/Fox vs. CNN face- Harris and Trump.png>){fig-alt="Side-by-side face detection bounding boxes comparing CNN Trump (23.3% face) and Fox News Harris (0.3% face)."}
+
+*Face detection  boxes comparing extreme close-ups CNN and Fox News*
+
+### Limits
+
+**Dictionary & Window:** Selecting keywords across six categories required subjective choices and overlapping phrases, potentially splitting related themes while erasing tone and context in candidate descriptions or interviews.
+
+**Paired Article-Thumbnails:** While ensuring direct 1 to 1 consitency between every text article and image, restricting visual corpus to each articles lead photographs or thumbnails potentially prevented more complex image modeling. 
+
+### Answer to the question
+
+CNN and Fox News broadcasting and coverage and framing of the 2024 nominees **Kamala Harris**, **Donald Trump**, **Tim Walz**, and **JD Vance** consist of distinct gendered, hierarchial and familal themes across both text and imagery. Male candidates are linked much more to fatherhood and masculinity while Harris is tied more to economic issues, and each network reinforces these differences through how close-up and brightly lit their thumbnail photos are.
+
+### What this reveals
+
+CNN and Fox News rely on **distinct gendered tropes** across both words and visuals—tying male nominees heavily to fatherhood and masculinity while framing Harris primarily around economic policy (especially on CNN). This reflects a political almost double standard: male candidates can leverage traditional fatherhood as a reliable strength, whereas female candidates face heightened pressures to prove executive competency and proficiency through policy. 
+
+:::
+:::
+
+::: {.small-source}
+**Sources:** 
+**Corpus:** 2024 campaign articles and lead image thumbnails from CNN (https://www.cnn.com) and Fox News (https://www.foxnews.com).
+**Dictionaries:** Bing Lui Opinion Lexicon
+**Tools:** image detection (package within R)
+:::
